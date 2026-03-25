@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* BACKGROUNDS */
+.app {
+  min-height: 100vh;
+  transition: 0.5s;
+  color: white;
+}
+
+.sunny-bg {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+.rainy-bg {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+}
+
+.cloudy-bg {
+  background: linear-gradient(135deg, #757f9a, #d7dde8);
+}
+
+.default-bg {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* NAVBAR */
+.navbar {
+  padding: 20px 40px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* MAIN */
+.container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+/* SEARCH */
+.search {
+  margin-bottom: 30px;
+}
+
+.search input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 220px;
+}
+
+.search button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #00d4ff;
+  cursor: pointer;
+}
+
+/* CARD */
+.card {
+  margin: 20px auto;
+  padding: 30px;
+  width: 260px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+}
+
+.desc {
+  text-transform: capitalize;
+}
+
+.extra {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* CHART */
+.chart {
+  margin-top: 40px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  width: 90%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+}
+
